@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Pass the Plate</title>
+<meta name="claude:search" content="English site for Pass the Plate: strangers give a meal, a charity orders it and Uber Eats delivers it. An illustrated street at dusk whose windows light up, then messages to Uber and Caritas, a receipt, the pilot and common questions.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Give a meal to someone you’ll never meet. A charity orders it, Uber Eats delivers it.">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<meta property="og:title" content="Tonight, someone eats because of you">
+<meta property="og:description" content="A stranger gives a meal. A charity chooses who it’s for. Uber Eats delivers it.">
+<meta property="og:image" content="/partage-en.png">
+<meta property="og:locale" content="en_GB">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+@font-face{font-family:Nunito;src:url(../fonts/nunito.woff2) format("woff2");font-weight:200 1000;font-display:swap}
+:root{color-scheme:light;--plum:#4b2140;--coral:#c8432b;--peach:#ffe2d1;--milk:#fff8f3;--sun:#ffd27a;--rose:#ffc3ae}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:12px}
+body{margin:0;background:var(--milk);color:var(--plum);font:17px/1.6 Nunito,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,p{margin:0}h1,h2{font-weight:900;line-height:1.05;letter-spacing:-.02em;text-wrap:balance}h1{font-size:clamp(38px,6vw,68px)}h2{font-size:clamp(31px,4.6vw,52px)}h3{font-size:21px;font-weight:800;line-height:1.25}
+p{max-width:60ch}a{color:inherit}
+.band{padding:clamp(52px,7vw,100px) max(18px,calc((100vw - 1120px)/2),4vw)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:12px 28px;border:0;border-radius:99px;background:var(--coral);color:#fff;font:800 17px Nunito,sans-serif;text-decoration:none;cursor:pointer;transition:transform .2s}.btn:hover{transform:translateY(-2px)}
+.lite{background:#fff;color:var(--plum)}:focus-visible{outline:3px solid var(--plum);outline-offset:3px}
+.src{font-size:14px;margin-top:20px}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style></head><body>
+
+<style>
+header{background:#ffd3b8;text-align:center}
+nav{display:flex;flex-wrap:wrap;justify-content:center;gap:0 24px;padding:16px 18px 0;font-weight:800}nav a{text-decoration:none;padding:9px 0}nav a:first-child{font-weight:900;font-size:20px;margin-right:auto}
+.hi{padding:clamp(24px,4vw,48px) 18px 26px;display:grid;justify-items:center;gap:18px}.hi h1{max-width:14ch}.hi p{font-size:19px;max-width:46ch}
+.street{display:block;width:100%;height:clamp(330px,46vw,600px)}
+.g{fill:var(--sun);transition:fill .9s}.s{fill:#c8432b;stroke:#c8432b;stroke-width:2;stroke-linecap:round;opacity:0;transition:opacity .9s}.off .g{fill:#3b1a35}.new .s{opacity:1}
+.bike.go{animation:ride 2.4s ease-in-out}@keyframes ride{0%{transform:translateX(-700px)}55%{transform:translateX(0)}100%{transform:translateX(0)}}
+#msg{min-height:3.2em;font-weight:700}
+@media(max-width:600px){nav a:first-child{width:100%;margin:0}}
+</style>
+<header>
+<nav><a href="#haut">Pass the Plate</a><a href="#uber">Uber</a><a href="#caritas">Caritas</a><a href="#pilote">The pilot</a><a href="../" lang="fr" hreflang="fr">Français</a></nav>
+<div class="hi" id="haut"><h1>Tonight, someone eats because of you</h1>
+<p>You give a meal. A charity chooses who it’s for. Uber Eats brings it, hot, to their door. You’ll never know their name, and that’s just fine.</p>
+<p style="font-size:15px;font-weight:700">Goal: Lausanne on 4 January 2027, then one city a month</p>
+<button class="btn" id="light">Light a window</button>
+<p id="msg" aria-live="polite">Behind every dark window, an empty plate. Try it.</p></div>
+<svg class="street" viewBox="0 0 1200 600" preserveAspectRatio="xMidYMax slice" role="img" aria-label="A street at dusk. Some windows are lit, others are still dark. A courier rides past on a bike.">
+<defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffd3b8"/><stop offset="1" stop-color="#ff9f86"/></linearGradient></defs><rect width="1200" height="600" fill="url(#sky)"/>
+<circle cx="905" cy="150" r="62" fill="#fff1d6"/><path d="M0 400Q180 250 380 340T760 300T1200 350V600H0z" fill="#f08c7c"/><path d="M0 450Q260 340 520 410T1200 400V600H0z" fill="#d96f6c"/>
+<path d="M40 250L151 188L262 250z" fill="#8b3d55"/><rect x="40" y="250" width="222" height="280" fill="#a94f63"/>
+<rect x="190" y="180" width="24" height="46" fill="#8b3d55"/>
+<g class="w"><rect x="66" y="274" width="44" height="54" rx="22" fill="#8b3d55"/><rect class="g" x="70" y="278" width="36" height="46" rx="18"/><path class="s" d="M79 312h18a9 9 0 0 1-18 0z M84 304q-4-5 0-9 M92 304q-4-5 0-9"/><path d="M64 328h48v5h-48z" fill="#ffe3cf"/></g>
+<g class="w"><rect x="128" y="274" width="44" height="54" rx="22" fill="#8b3d55"/><rect class="g" x="132" y="278" width="36" height="46" rx="18"/><path class="s" d="M141 312h18a9 9 0 0 1-18 0z M146 304q-4-5 0-9 M154 304q-4-5 0-9"/><path d="M126 328h48v5h-48z" fill="#ffe3cf"/></g>
+<g class="w"><rect x="190" y="274" width="44" height="54" rx="22" fill="#8b3d55"/><rect class="g" x="194" y="278" width="36" height="46" rx="18"/><path class="s" d="M203 312h18a9 9 0 0 1-18 0z M208 304q-4-5 0-9 M216 304q-4-5 0-9"/><path d="M188 328h48v5h-48z" fill="#ffe3cf"/></g>
+<g class="w"><rect x="66" y="337" width="44" height="54" rx="22" fill="#8b3d55"/><rect class="g" x="70" y="341" width="36" height="46" rx="18"/><path class="s" d="M79 375h18a9 9 0 0 1-18 0z M84 367q-4-5 0-9 M92 367q-4-5 0-9"/><path d="M64 391h48v5h-48z" fill="#ffe3cf"/></g>
+<g class="w off"><rect x="128" y="337" width="44" height="54" rx="22" fill="#8b3d55"/><rect class="g" x="132" y="341" width="36" height="46" rx="18"/><path class="s" d="M141 375h18a9 9 0 0 1-18 0z M146 367q-4-5 0-9 M154 367q-4-5 0-9"/><path d="M126 391h48v5h-48z" fill="#ffe3cf"/></g>
+<g class="w"><rect x="190" y="337" width="44" height="54" rx="22" fill="#8b3d55"/><rect class="g" x="194" y="341" width="36" height="46" rx="18"/><path class="s" d="M203 375h18a9 9 0 0 1-18 0z M208 367q-4-5 0-9 M216 367q-4-5 0-9"/><path d="M188 391h48v5h-48z" fill="#ffe3cf"/></g>
+<g class="w"><rect x="66" y="401" width="44" height="54" rx="22" fill="#8b3d55"/><rect class="g" x="70" y="405" width="36" height="46" rx="18"/><path class="s" d="M79 439h18a9 9 0 0 1-18 0z M84 431q-4-5 0-9 M92 431q-4-5 0-9"/><path d="M64 455h48v5h-48z" fill="#ffe3cf"/></g>
+<g class="w"><rect x="128" y="401" width="44" height="54" rx="22" fill="#8b3d55"/><rect class="g" x="132" y="405" width="36" height="46" rx="18"/><path class="s" d="M141 439h18a9 9 0 0 1-18 0z M146 431q-4-5 0-9 M154 431q-4-5 0-9"/><path d="M126 455h48v5h-48z" fill="#ffe3cf"/></g>
+<g class="w"><rect x="190" y="401" width="44" height="54" rx="22" fill="#8b3d55"/><rect class="g" x="194" y="405" width="36" height="46" rx="18"/><path class="s" d="M203 439h18a9 9 0 0 1-18 0z M208 431q-4-5 0-9 M216 431q-4-5 0-9"/><path d="M188 455h48v5h-48z" fill="#ffe3cf"/></g>
+<path d="M128 530v-50a23 23 0 0 1 46 0v50z" fill="#8b3d55"/><circle cx="164" cy="502" r="3" fill="#ffd27a"/>
+<path d="M262 176V150H484V176z" fill="#cc6555"/><rect x="262" y="176" width="222" height="354" fill="#e8806a"/>
+<g class="w"><rect x="288" y="200" width="44" height="54" rx="22" fill="#cc6555"/><rect class="g" x="292" y="204" width="36" height="46" rx="18"/><path class="s" d="M301 238h18a9 9 0 0 1-18 0z M306 230q-4-5 0-9 M314 230q-4-5 0-9"/><path d="M286 254h48v5h-48z" fill="#ffe3cf"/></g>
+<g class="w"><rect x="350" y="200" width="44" height="54" rx="22" fill="#cc6555"/><rect class="g" x="354" y="204" width="36" height="46" rx="18"/><path class="s" d="M363 238h18a9 9 0 0 1-18 0z M368 230q-4-5 0-9 M376 230q-4-5 0-9"/><path d="M348 254h48v5h-48z" fill="#ffe3cf"/></g>
+<g class="w"><rect x="412" y="200" width="44" height="54" rx="22" fill="#cc6555"/><rect class="g" x="416" y="204" width="36" height="46" rx="18"/><path class="s" d="M425 238h18a9 9 0 0 1-18 0z M430 230q-4-5 0-9 M438 230q-4-5 0-9"/><path d="M410 254h48v5h-48z" fill="#ffe3cf"/></g>
+<g class="w off"><rect x="288" y="266" width="44" height="54" rx="22" fill="#cc6555"/><rect class="g" x="292" y="270" width="36" height="46" rx="18"/><path class="s" d="M301 304h18a9 9 0 0 1-18 0z M306 296q-4-5 0-9 M314 296q-4-5 0-9"/><path d="M286 320h48v5h-48z" fill="#ffe3cf"/></g>
+<g class="w"><rect x="350" y="266" width="44" height="54" rx="22" fill="#cc6555"/><rect class="g" x="354" y="270" width="36" height="46" rx="18"/><path class="s" d="M363 304h18a9 9 0 0 1-18 0z M368 296q-4-5 0-9 M376 296q-4-5 0-9"/><path d="M348 320h48v5h-48z" fill="#ffe3cf"/></g>
+<g class="w"><rect x="412" y="266" width="44" height="54" rx="22" fill="#cc6555"/><rect class="g" x="416" y="270" width="36" height="46" rx="18"/><path class="s" d="M425 304h18a9 9 0 0 1-18 0z M430 296q-4-5 0-9 M438 296q-4-5 0-9"/><path d="M410 320h48v5h-48z" fill="#ffe3cf"/></g>
+<g class="w"><rect x="288" y="332" width="44" height="54" rx="22" fill="#cc6555"/><rect class="g" x="292" y="336" width="36" height="46" rx="18"/><path class="s" d="M301 370h18a9 9 0 0 1-18 0z M306 362q-4-5 0-9 M314 362q-4-5 0-9"/><path d="M286 386h48v5h-48z" fill="#ffe3cf"/></g>
+<g class="w"><rect x="350" y="332" width="44" height="54" rx="22" fill="#cc6555"/><rect class="g" x="354" y="336" width="36" height="46" rx="18"/><path class="s" d="M363 370h18a9 9 0 0 1-18 0z M368 362q-4-5 0-9 M376 362q-4-5 0-9"/><path d="M348 386h48v5h-48z" fill="#ffe3cf"/></g>
+<g class="w off"><rect x="412" y="332" width="44" height="54" rx="22" fill="#cc6555"/><rect class="g" x="416" y="336" width="36" height="46" rx="18"/><path class="s" d="M425 370h18a9 9 0 0 1-18 0z M430 362q-4-5 0-9 M438 362q-4-5 0-9"/><path d="M410 386h48v5h-48z" fill="#ffe3cf"/></g>
+<g class="w"><rect x="288" y="398" width="44" height="54" rx="22" fill="#cc6555"/><rect class="g" x="292" y="402" width="36" height="46" rx="18"/><path class="s" d="M301 436h18a9 9 0 0 1-18 0z M306 428q-4-5 0-9 M314 428q-4-5 0-9"/><path d="M286 452h48v5h-48z" fill="#ffe3cf"/></g>
+<g class="w off"><rect x="350" y="398" width="44" height="54" rx="22" fill="#cc6555"/><rect class="g" x="354" y="402" width="36" height="46" rx="18"/><path class="s" d="M363 436h18a9 9 0 0 1-18 0z M368 428q-4-5 0-9 M376 428q-4-5 0-9"/><path d="M348 452h48v5h-48z" fill="#ffe3cf"/></g>
+<g class="w"><rect x="412" y="398" width="44" height="54" rx="22" fill="#cc6555"/><rect class="g" x="416" y="402" width="36" height="46" rx="18"/><path class="s" d="M425 436h18a9 9 0 0 1-18 0z M430 428q-4-5 0-9 M438 428q-4-5 0-9"/><path d="M410 452h48v5h-48z" fill="#ffe3cf"/></g>
+<path d="M350 530v-50a23 23 0 0 1 46 0v50z" fill="#cc6555"/><circle cx="386" cy="502" r="3" fill="#ffd27a"/>
+<path d="M484 226L595 164L706 226z" fill="#67304f"/><rect x="484" y="226" width="222" height="304" fill="#7d3a5c"/>
+<rect x="634" y="156" width="24" height="46" fill="#67304f"/>
+<g class="w"><rect x="510" y="250" width="44" height="54" rx="22" fill="#67304f"/><rect class="g" x="514" y="254" width="36" height="46" rx="18"/><path class="s" d="M523 288h18a9 9 0 0 1-18 0z M528 280q-4-5 0-9 M536 280q-4-5 0-9"/><path d="M508 304h48v5h-48z" fill="#ffe3cf"/></g>
+<g class="w off"><rect x="572" y="250" width="44" height="54" rx="22" fill="#67304f"/><rect class="g" x="576" y="254" width="36" height="46" rx="18"/><path class="s" d="M585 288h18a9 9 0 0 1-18 0z M590 280q-4-5 0-9 M598 280q-4-5 0-9"/><path d="M570 304h48v5h-48z" fill="#ffe3cf"/></g>
+<g class="w"><rect x="634" y="250" width="44" height="54" rx="22" fill="#67304f"/><rect class="g" x="638" y="254" width="36" height="46" rx="18"/><path class="s" d="M647 288h18a9 9 0 0 1-18 0z M652 280q-4-5 0-9 M660 280q-4-5 0-9"/><path d="M632 304h48v5h-48z" fill="#ffe3cf"/></g>
+<g class="w"><rect x="510" y="321" width="44" height="54" rx="22" fill="#67304f"/><rect class="g" x="514" y="325" width="36" height="46" rx="18"/><path class="s" d="M523 359h18a9 9 0 0 1-18 0z M528 351q-4-5 0-9 M536 351q-4-5 0-9"/><path d="M508 375h48v5h-48z" fill="#ffe3cf"/></g>
+<g class="w"><rect x="572" y="321" width="44" height="54" rx="22" fill="#67304f"/><rect class="g" x="576" y="325" width="36" height="46" rx="18"/><path class="s" d="M585 359h18a9 9 0 0 1-18 0z M590 351q-4-5 0-9 M598 351q-4-5 0-9"/><path d="M570 375h48v5h-48z" fill="#ffe3cf"/></g>
+<g class="w off"><rect x="634" y="321" width="44" height="54" rx="22" fill="#67304f"/><rect class="g" x="638" y="325" width="36" height="46" rx="18"/><path class="s" d="M647 359h18a9 9 0 0 1-18 0z M652 351q-4-5 0-9 M660 351q-4-5 0-9"/><path d="M632 375h48v5h-48z" fill="#ffe3cf"/></g>
+<g class="w off"><rect x="510" y="393" width="44" height="54" rx="22" fill="#67304f"/><rect class="g" x="514" y="397" width="36" height="46" rx="18"/><path class="s" d="M523 431h18a9 9 0 0 1-18 0z M528 423q-4-5 0-9 M536 423q-4-5 0-9"/><path d="M508 447h48v5h-48z" fill="#ffe3cf"/></g>
+<g class="w"><rect x="572" y="393" width="44" height="54" rx="22" fill="#67304f"/><rect class="g" x="576" y="397" width="36" height="46" rx="18"/><path class="s" d="M585 431h18a9 9 0 0 1-18 0z M590 423q-4-5 0-9 M598 423q-4-5 0-9"/><path d="M570 447h48v5h-48z" fill="#ffe3cf"/></g>
+<g class="w"><rect x="634" y="393" width="44" height="54" rx="22" fill="#67304f"/><rect class="g" x="638" y="397" width="36" height="46" rx="18"/><path class="s" d="M647 431h18a9 9 0 0 1-18 0z M652 423q-4-5 0-9 M660 423q-4-5 0-9"/><path d="M632 447h48v5h-48z" fill="#ffe3cf"/></g>
+<path d="M572 530v-50a23 23 0 0 1 46 0v50z" fill="#67304f"/><circle cx="608" cy="502" r="3" fill="#ffd27a"/>
+<path d="M706 150V124H928V150z" fill="#d9835f"/><rect x="706" y="150" width="222" height="380" fill="#f0a07c"/>
+<g class="w"><rect x="732" y="174" width="44" height="54" rx="22" fill="#d9835f"/><rect class="g" x="736" y="178" width="36" height="46" rx="18"/><path class="s" d="M745 212h18a9 9 0 0 1-18 0z M750 204q-4-5 0-9 M758 204q-4-5 0-9"/><path d="M730 228h48v5h-48z" fill="#ffe3cf"/></g>
+<g class="w"><rect x="794" y="174" width="44" height="54" rx="22" fill="#d9835f"/><rect class="g" x="798" y="178" width="36" height="46" rx="18"/><path class="s" d="M807 212h18a9 9 0 0 1-18 0z M812 204q-4-5 0-9 M820 204q-4-5 0-9"/><path d="M792 228h48v5h-48z" fill="#ffe3cf"/></g>
+<g class="w"><rect x="856" y="174" width="44" height="54" rx="22" fill="#d9835f"/><rect class="g" x="860" y="178" width="36" height="46" rx="18"/><path class="s" d="M869 212h18a9 9 0 0 1-18 0z M874 204q-4-5 0-9 M882 204q-4-5 0-9"/><path d="M854 228h48v5h-48z" fill="#ffe3cf"/></g>
+<g class="w off"><rect x="732" y="246" width="44" height="54" rx="22" fill="#d9835f"/><rect class="g" x="736" y="250" width="36" height="46" rx="18"/><path class="s" d="M745 284h18a9 9 0 0 1-18 0z M750 276q-4-5 0-9 M758 276q-4-5 0-9"/><path d="M730 300h48v5h-48z" fill="#ffe3cf"/></g>
+<g class="w"><rect x="794" y="246" width="44" height="54" rx="22" fill="#d9835f"/><rect class="g" x="798" y="250" width="36" height="46" rx="18"/><path class="s" d="M807 284h18a9 9 0 0 1-18 0z M812 276q-4-5 0-9 M820 276q-4-5 0-9"/><path d="M792 300h48v5h-48z" fill="#ffe3cf"/></g>
+<g class="w"><rect x="856" y="246" width="44" height="54" rx="22" fill="#d9835f"/><rect class="g" x="860" y="250" width="36" height="46" rx="18"/><path class="s" d="M869 284h18a9 9 0 0 1-18 0z M874 276q-4-5 0-9 M882 276q-4-5 0-9"/><path d="M854 300h48v5h-48z" fill="#ffe3cf"/></g>
+<g class="w"><rect x="732" y="319" width="44" height="54" rx="22" fill="#d9835f"/><rect class="g" x="736" y="323" width="36" height="46" rx="18"/><path class="s" d="M745 357h18a9 9 0 0 1-18 0z M750 349q-4-5 0-9 M758 349q-4-5 0-9"/><path d="M730 373h48v5h-48z" fill="#ffe3cf"/></g>
+<g class="w"><rect x="794" y="319" width="44" height="54" rx="22" fill="#d9835f"/><rect class="g" x="798" y="323" width="36" height="46" rx="18"/><path class="s" d="M807 357h18a9 9 0 0 1-18 0z M812 349q-4-5 0-9 M820 349q-4-5 0-9"/><path d="M792 373h48v5h-48z" fill="#ffe3cf"/></g>
+<g class="w off"><rect x="856" y="319" width="44" height="54" rx="22" fill="#d9835f"/><rect class="g" x="860" y="323" width="36" height="46" rx="18"/><path class="s" d="M869 357h18a9 9 0 0 1-18 0z M874 349q-4-5 0-9 M882 349q-4-5 0-9"/><path d="M854 373h48v5h-48z" fill="#ffe3cf"/></g>
+<g class="w"><rect x="732" y="392" width="44" height="54" rx="22" fill="#d9835f"/><rect class="g" x="736" y="396" width="36" height="46" rx="18"/><path class="s" d="M745 430h18a9 9 0 0 1-18 0z M750 422q-4-5 0-9 M758 422q-4-5 0-9"/><path d="M730 446h48v5h-48z" fill="#ffe3cf"/></g>
+<g class="w off"><rect x="794" y="392" width="44" height="54" rx="22" fill="#d9835f"/><rect class="g" x="798" y="396" width="36" height="46" rx="18"/><path class="s" d="M807 430h18a9 9 0 0 1-18 0z M812 422q-4-5 0-9 M820 422q-4-5 0-9"/><path d="M792 446h48v5h-48z" fill="#ffe3cf"/></g>
+<g class="w"><rect x="856" y="392" width="44" height="54" rx="22" fill="#d9835f"/><rect class="g" x="860" y="396" width="36" height="46" rx="18"/><path class="s" d="M869 430h18a9 9 0 0 1-18 0z M874 422q-4-5 0-9 M882 422q-4-5 0-9"/><path d="M854 446h48v5h-48z" fill="#ffe3cf"/></g>
+<path d="M794 530v-50a23 23 0 0 1 46 0v50z" fill="#d9835f"/><circle cx="830" cy="502" r="3" fill="#ffd27a"/>
+<path d="M928 240L1039 178L1150 240z" fill="#7a374f"/><rect x="928" y="240" width="222" height="290" fill="#94465f"/>
+<rect x="1078" y="170" width="24" height="46" fill="#7a374f"/>
+<g class="w"><rect x="954" y="264" width="44" height="54" rx="22" fill="#7a374f"/><rect class="g" x="958" y="268" width="36" height="46" rx="18"/><path class="s" d="M967 302h18a9 9 0 0 1-18 0z M972 294q-4-5 0-9 M980 294q-4-5 0-9"/><path d="M952 318h48v5h-48z" fill="#ffe3cf"/></g>
+<g class="w"><rect x="1016" y="264" width="44" height="54" rx="22" fill="#7a374f"/><rect class="g" x="1020" y="268" width="36" height="46" rx="18"/><path class="s" d="M1029 302h18a9 9 0 0 1-18 0z M1034 294q-4-5 0-9 M1042 294q-4-5 0-9"/><path d="M1014 318h48v5h-48z" fill="#ffe3cf"/></g>
+<g class="w"><rect x="1078" y="264" width="44" height="54" rx="22" fill="#7a374f"/><rect class="g" x="1082" y="268" width="36" height="46" rx="18"/><path class="s" d="M1091 302h18a9 9 0 0 1-18 0z M1096 294q-4-5 0-9 M1104 294q-4-5 0-9"/><path d="M1076 318h48v5h-48z" fill="#ffe3cf"/></g>
+<g class="w"><rect x="954" y="331" width="44" height="54" rx="22" fill="#7a374f"/><rect class="g" x="958" y="335" width="36" height="46" rx="18"/><path class="s" d="M967 369h18a9 9 0 0 1-18 0z M972 361q-4-5 0-9 M980 361q-4-5 0-9"/><path d="M952 385h48v5h-48z" fill="#ffe3cf"/></g>
+<g class="w off"><rect x="1016" y="331" width="44" height="54" rx="22" fill="#7a374f"/><rect class="g" x="1020" y="335" width="36" height="46" rx="18"/><path class="s" d="M1029 369h18a9 9 0 0 1-18 0z M1034 361q-4-5 0-9 M1042 361q-4-5 0-9"/><path d="M1014 385h48v5h-48z" fill="#ffe3cf"/></g>
+<g class="w"><rect x="1078" y="331" width="44" height="54" rx="22" fill="#7a374f"/><rect class="g" x="1082" y="335" width="36" height="46" rx="18"/><path class="s" d="M1091 369h18a9 9 0 0 1-18 0z M1096 361q-4-5 0-9 M1104 361q-4-5 0-9"/><path d="M1076 385h48v5h-48z" fill="#ffe3cf"/></g>
+<g class="w"><rect x="954" y="397" width="44" height="54" rx="22" fill="#7a374f"/><rect class="g" x="958" y="401" width="36" height="46" rx="18"/><path class="s" d="M967 435h18a9 9 0 0 1-18 0z M972 427q-4-5 0-9 M980 427q-4-5 0-9"/><path d="M952 451h48v5h-48z" fill="#ffe3cf"/></g>
+<g class="w"><rect x="1016" y="397" width="44" height="54" rx="22" fill="#7a374f"/><rect class="g" x="1020" y="401" width="36" height="46" rx="18"/><path class="s" d="M1029 435h18a9 9 0 0 1-18 0z M1034 427q-4-5 0-9 M1042 427q-4-5 0-9"/><path d="M1014 451h48v5h-48z" fill="#ffe3cf"/></g>
+<g class="w"><rect x="1078" y="397" width="44" height="54" rx="22" fill="#7a374f"/><rect class="g" x="1082" y="401" width="36" height="46" rx="18"/><path class="s" d="M1091 435h18a9 9 0 0 1-18 0z M1096 427q-4-5 0-9 M1104 427q-4-5 0-9"/><path d="M1076 451h48v5h-48z" fill="#ffe3cf"/></g>
+<path d="M1016 530v-50a23 23 0 0 1 46 0v50z" fill="#7a374f"/><circle cx="1052" cy="502" r="3" fill="#ffd27a"/>
+<rect y="528" width="1200" height="72" fill="#4b2140"/><rect y="528" width="1200" height="8" fill="#6d3453"/>
+<g class="bike"><g transform="translate(560 452)"><g fill="none" stroke="#ffe3cf" stroke-width="6"><circle cx="24" cy="98" r="25"/><circle cx="126" cy="98" r="25"/><path d="M24 98l30-42h50l22 42M54 56l22 42h-52M76 98l30-46M104 56l-6-16h16" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/></g>
+<path d="M56 50l24 22-6 26" fill="none" stroke="#2c4a6b" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/><path d="M52 52C50 20 60 2 76-4c12 4 16 14 12 22L70 54z" fill="#fff1d6"/><path d="M78 8l24 30" stroke="#fff1d6" stroke-width="10" stroke-linecap="round"/><circle cx="88" cy="-20" r="15" fill="#8a5038"/><path d="M71-22a17 17 0 0 1 34-2z" fill="#c8432b"/>
+<rect x="6" y="-14" width="50" height="50" rx="9" fill="#c8432b"/><path d="M31 23c-18-11-13-23-5-23 3 0 5 3 5 5 0-2 2-5 5-5 8 0 13 12-5 23z" fill="#fff1d6"/></g></g></svg>
+</header>
+
+<style>
+.five ul{list-style:none;padding:0;margin:40px 0 0;display:grid;grid-template-columns:repeat(5,1fr);gap:16px}.five li{background:var(--peach);border-radius:28px;padding:24px 20px}.five li:nth-child(even){background:var(--rose)}.five b{display:block;font-size:20px;font-weight:900;margin-bottom:6px;line-height:1.2}
+@media(max-width:900px){.five ul{grid-template-columns:1fr 1fr}.five li:last-child{grid-column:1/-1}}@media(max-width:480px){.five ul{gap:10px}.five li{padding:18px 16px}}
+</style>
+<section class="band five"><h2>One meal. Five winners.</h2><p style="margin-top:16px">The restaurant, the courier and Uber are all paid as usual. That’s why the idea can last.</p>
+<ul><li><b>The person</b>gets a hot meal at home, with dignity.</li><li><b>The donor</b>does good in a minute.</li><li><b>The restaurant</b>sells a meal at its normal price.</li><li><b>The courier</b>is paid for one more delivery.</li><li><b>Uber</b>earns its living and shows it has a heart.</li></ul></section>
+
+<style>
+.ub{background:var(--plum);color:#fff3ea}.two{display:grid;grid-template-columns:1.15fr 1fr;gap:36px 6vw;align-items:start}.lst{list-style:none;margin:0;padding:0}.lst li{padding:18px 0;border-top:2px solid #ffffff2e}.lst b{display:block;font-size:20px;font-weight:900;line-height:1.3}.ub .btn{margin-top:28px}
+.pdf{display:block;width:fit-content;margin-top:10px;padding:10px 0;font-weight:800}
+.ca{background:var(--rose)}.ca .lst li{border-color:#4b214033}.hey{font-weight:800;font-size:19px;margin-bottom:14px}
+@media(max-width:800px){.two{grid-template-columns:1fr}}
+</style>
+<section class="band ub" id="uber"><div class="two"><div><p class="hey">Dear Uber team,</p><h2>We’re not asking for a donation. We’re bringing you orders.</h2>
+<p style="margin-top:20px">You deliver almost everywhere. One door is still left out: the one belonging to people who can’t pay. What if strangers paid for them? All that’s missing is you.</p>
+<a class="btn" href="mailto:contact@geniuslab.ch?subject=Pass%20the%20Plate%20%E2%80%93%20Uber">Let’s talk for 30 minutes</a><a class="pdf" href="../pdf/pass-the-plate-uber-en.pdf">Proposal for Uber (PDF)</a></div>
+<ul class="lst"><li><b>Your fees? Keep them.</b>Every order is paid in full. The courier and the restaurant are paid too.</li>
+<li><b>Your tool? It exists.</b>Uber gifts already work on Uber Eats. We need a larger monthly amount, for meals only.</li>
+<li><b>Your risk? 90 days.</b>Lausanne first, with 500 meals. Then one city a month. If it doesn’t work, we stop there.</li>
+<li><b>Your story? The best one to tell.</b>“Send a gift” to someone you don’t know.</li></ul></div></section>
+
+<section class="band ca" id="caritas"><div class="two"><div><p class="hey">Dear Caritas team,</p><h2>You know the faces. We fill the plate.</h2>
+<p style="margin-top:20px">Some evenings, shopping or cooking is impossible: illness, age, a small child, exhaustion. On those evenings, you could have a proper meal delivered to the person who needs it.</p>
+<a class="btn" style="margin-top:28px" href="mailto:contact@geniuslab.ch?subject=Pass%20the%20Plate%20%E2%80%93%20Caritas">Let’s have a coffee</a><a class="pdf" href="../pdf/pass-the-plate-caritas-en.pdf">Proposal for Caritas (PDF)</a></div>
+<ul class="lst"><li><b>No list to share.</b>You choose the people. We never ask for a name.</li>
+<li><b>No queue.</b>The meal arrives like any other delivery. The neighbours will never know.</li>
+<li><b>No costs to advance.</b>Each month, you receive a budget already funded by donations.</li>
+<li><b>And your time?</b>About 38 orders a week. That is real work, so we talk about it before we start.</li></ul></div></section>
+
+<style>
+.tk{display:grid;grid-template-columns:1fr minmax(0,380px);gap:40px 8vw;align-items:center}.rc{background:#fff;padding:32px 28px 40px;border-radius:14px 14px 0 0;transform:rotate(1.5deg);box-shadow:0 18px 40px #4b214022;-webkit-mask:radial-gradient(9px at 50% 100%,#0000 98%,#000) 0 0/24px 100%;mask:radial-gradient(9px at 50% 100%,#0000 98%,#000) 0 0/24px 100%}
+.rc div{display:flex;justify-content:space-between;gap:12px;padding:11px 0;border-bottom:2px dashed #4b214030}.rc .t{font-size:28px;font-weight:900;border:0}
+.num{font-size:clamp(58px,10vw,118px);font-weight:900;line-height:.95;letter-spacing:-.04em;color:var(--coral)}
+@media(max-width:800px){.tk{grid-template-columns:1fr}}
+</style>
+<section class="band"><div class="tk"><div><div class="num">743,000</div><p style="font-size:20px;margin-top:14px">people in Switzerland live below the poverty line. Of them, 175,000 have a job.</p>
+<p class="src">Source: <a href="https://dam-api.bfs.admin.ch/hub/api/dam/assets/36392937/master">Swiss Federal Statistical Office</a>, 2024 figures.</p>
+<p style="margin-top:28px;font-size:20px;font-weight:800">A curry won’t fix everything. But tonight, for one person, it changes everything.</p></div>
+<div class="rc"><h3 style="margin-bottom:12px">The receipt, nothing hidden</h3><div><span>A meal of their choice</span><b>CHF 25</b></div><div><span>Delivery and service</span><b>CHF 8</b></div><div><span>A kind word</span><b>free</b></div><div class="t"><span>Total</span><span>CHF 33</span></div><p style="font-size:14px">Estimated averages, to be confirmed with Uber.</p></div></div></section>
+
+<style>
+.pi{background:var(--peach)}.k{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:36px 0}.k b{display:block;font-size:clamp(44px,8vw,92px);font-weight:900;line-height:1;color:var(--coral)}
+.st{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(4,1fr);gap:22px}.st li{border-top:4px solid var(--coral);padding-top:14px}.st b{display:block;font-size:19px;font-weight:900}
+.cal{list-style:none;margin:20px 0 0;padding:0;display:grid;grid-template-columns:repeat(6,1fr);gap:12px}.cal li{background:#fff;border-radius:22px;padding:18px 16px;font-size:15px}.cal b{display:block;font-size:19px;font-weight:900}.cal li:first-child{background:var(--coral);color:#fff}@media(max-width:900px){.cal{grid-template-columns:repeat(3,1fr)}}@media(max-width:480px){.cal{grid-template-columns:1fr 1fr}}
+@media(max-width:800px){.st{grid-template-columns:1fr 1fr}}@media(max-width:480px){.st{grid-template-columns:1fr}}
+</style>
+<section class="band pi" id="pilote"><h2>We start small. We start fast.</h2>
+<div class="k"><div><b>500</b>meals</div><div><b>90</b>days</div><div><b>1</b>city: Lausanne</div></div>
+<ol class="st"><li><b>Donations fill the pot</b>CHF 33 per meal, delivery included.</li><li><b>The charity gets its budget</b>One Uber gift each month.</li><li><b>It asks: “What do you feel like?”</b>Then it places the order.</li><li><b>The meal arrives</b>The donor is told. Nothing more.</li></ol>
+<h3 style="margin-top:48px;font-size:clamp(26px,3.4vw,38px);font-weight:900">A new city every month</h3><ol class="cal"><li><b>Lausanne</b>4 January 2027</li><li><b>Fribourg</b>4 February 2027</li><li><b>Geneva</b>4 March 2027</li><li><b>Neuchâtel</b>4 April 2027</li><li><b>Sion</b>4 May 2027</li><li><b>Delémont</b>4 June 2027</li></ol><p style="margin-top:20px">Target dates, if each cantonal Caritas says yes and Uber Eats delivers in the city. The pot would be shared on two criteria, counted equally: the city’s population and the number of people supported.</p></section>
+
+<style>
+details{border-bottom:2px solid #4b214026;padding:6px 0}summary{cursor:pointer;font-weight:800;font-size:19px;padding:14px 0}details p{padding-bottom:18px}
+footer{background:var(--coral);color:#fff;text-align:center}footer p{margin-inline:auto}footer .b{display:flex;flex-wrap:wrap;justify-content:center;gap:14px;margin:30px 0}
+</style>
+<section class="band"><h2 style="margin-bottom:24px">The awkward questions</h2>
+<details open><summary>Why pay for delivery instead of groceries?</summary><p>Because some evenings, shopping or cooking isn’t possible. Pass the Plate adds to food aid. It doesn’t replace it.</p></details>
+<details><summary>Does part of the donation go to Uber?</summary><p>Yes, and we print it on the receipt. About CHF 8 pays for delivery and service. The rest pays for the restaurant meal.</p></details>
+<details><summary>How do you prevent abuse?</summary><p>Only the charity orders, for people it already supports. Meals only, no alcohol, with a report every month.</p></details>
+<details><summary>What about people without a home or a phone?</summary><p>The charity orders for everyone. The meal can go to a shelter or a day centre.</p></details></section>
+
+<footer class="band"><h2>There are still windows to light</h2><p style="margin-top:14px;font-size:19px">Uber, Caritas: all it takes is two yeses.</p>
+<div class="b"><a class="btn lite" href="mailto:contact@geniuslab.ch?subject=Pass%20the%20Plate">Write to Noura</a></div>
+<p style="font-weight:800">Noura Schärer, contact@geniuslab.ch</p>
+<p class="src">Independent proposal. Neither Uber nor Caritas has approved it to date. Trademarks belong to their owners. This site does not collect donations yet.</p></footer>
+
+<script>{
+const M=["A vegetable curry has just reached the third floor.","Pumpkin soup, for a lady who no longer goes out.","Two pizzas. Tonight, the kids chose.","Roast chicken, after a long day at work.","Fresh pasta, and a note: “Have a lovely evening.”","Couscous, still steaming.","Ravioli, for someone just out of hospital.","Fondue for one. With plenty of bread."];
+const b=document.getElementById('light'),m=document.getElementById('msg'),k=document.querySelector('.bike'),W=[...document.querySelectorAll('.off')].sort((p,q)=>d(p)-d(q));
+function d(e){return Math.abs(e.getBBox().x-580)}
+let i=0;const lit=n=>{W.forEach((e,j)=>{e.classList.toggle('off',j>=n);e.classList.toggle('new',j<n)});i=n;b.textContent=n>=W.length?'Start again':n?'Light another window':'Light a window'};
+b.onclick=()=>{if(i>=W.length){lit(0);m.textContent='Night falls again. One more time?';return}
+lit(i+1);m.textContent=i==W.length?'The whole street has eaten. Imagine a city.':M[(i-1)%M.length];k.classList.remove('go');k.getBoundingClientRect();k.classList.add('go')};
+window.claude?.hot?.snapshot(()=>({i}));window.claude?.hot?.ready?.(s=>s.i&&lit(s.i));
+}</script></body></html>
