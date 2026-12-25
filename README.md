@@ -14,6 +14,8 @@ Site statique bilingue, avec une seule fonction serveur pour les dons (`api/don.
 | Dons | `/dons` | `/en/donate` |
 | Merci (après paiement) | `/merci` | `/en/thank-you` |
 
+Le logo est dans `logo/` (SVG et PNG).
+
 Les propositions en PDF pour Uber et Caritas sont dans `pdf/`, en français et en anglais.
 
 ## Mettre en ligne sur Vercel
