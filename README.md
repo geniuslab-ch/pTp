@@ -3,36 +3,48 @@
 Un inconnu offre un repas. Une association choisit pour qui. Uber Eats le livre.
 *A stranger gives a meal. A charity chooses who it's for. Uber Eats delivers it.*
 
-Site statique bilingue, sans dépendance ni étape de build.
+Site statique bilingue, avec une seule fonction serveur pour les dons (`api/don.js`). Aucune dépendance, aucune étape de build.
 
-| Page | Fichier |
-|---|---|
-| Français | `index.html` |
-| English | `en/index.html` |
-
-| Proposition | Français | English |
+| Page | Français | English |
 |---|---|---|
-| Uber | `pdf/pass-the-plate-uber-fr.pdf` | `pdf/pass-the-plate-uber-en.pdf` |
-| Caritas | `pdf/pass-the-plate-caritas-fr.pdf` | `pdf/pass-the-plate-caritas-en.pdf` |
+| Accueil | `/` | `/en` |
+| Uber | `/uber` | `/en/uber` |
+| Caritas | `/caritas` | `/en/caritas` |
+| Le pilote | `/pilote` | `/en/pilot` |
+| Dons | `/dons` | `/en/donate` |
+| Merci (après paiement) | `/merci` | `/en/thank-you` |
+
+Les propositions en PDF pour Uber et Caritas sont dans `pdf/`, en français et en anglais.
 
 ## Mettre en ligne sur Vercel
 
-1. Importer ce dépôt dans Vercel.
-2. Framework : **Other**. Laisser vides la commande de build et le dossier de sortie.
-3. Déployer.
-4. Une fois l'adresse connue, mettre l'adresse complète dans la balise `og:image` des deux pages, pour l'aperçu sur les réseaux sociaux.
+1. Importer ce dépôt. Framework : **Other**. Laisser vides la commande de build et le dossier de sortie.
+2. Déployer.
+3. Une fois l'adresse connue, mettre l'adresse complète dans la balise `og:image` de chaque page.
 
-## Voir en local
+## Activer les dons
 
-    python3 -m http.server 8000
+Dans Vercel, **Settings > Environment Variables** :
 
-## Calendrier visé
+| Variable | Valeur |
+|---|---|
+| `STRIPE_SECRET_KEY` | Clé secrète Stripe. Commencer par la clé de test (`sk_test_…`) |
+| `DONATION_HOLDER` | Nom de l'organisation qui reçoit l'argent, affiché aux donateurs |
 
-Lancement de la campagne le 4 janvier 2027. Ouvertures : Lausanne le 4 février, Fribourg le 4 mars, Genève le 4 avril, Neuchâtel le 4 mai, Sion le 4 juin, Delémont le 4 juillet. Chaque ville a un mois de préparation. Ces dates dépendent de l'accord de chaque Caritas et de la couverture d'Uber Eats.
+Redéployer après chaque changement de variable.
+
+- Sans clé : la page indique que les dons ouvriront bientôt.
+- Clé de test : la page fonctionne et affiche « Mode test ». Carte d'essai Stripe : 4242 4242 4242 4242.
+- Clé réelle : les dons n'ouvrent que si `DONATION_HOLDER` est rempli.
+
+**Ne jamais mettre une clé Stripe dans ce dépôt : il peut être public.**
+
+TWINT s'active dans Stripe, sous Settings > Payment methods. Le mot du donateur apparaît dans les métadonnées de chaque paiement (`note`).
 
 ## À savoir
 
-Proposition indépendante. Ni Uber ni Caritas ne l'ont approuvée à ce jour. Le site ne collecte pas de dons.
+Proposition indépendante. Ni Uber ni Caritas ne l'ont approuvée à ce jour.
+Calendrier visé : campagne le 4 janvier 2027, premiers repas à Lausanne le 4 février, puis une ville par mois.
 Police Nunito sous licence SIL OFL (`fonts/`).
 
 Contact : contact@geniuslab.ch

@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><title>Faire un don | Pass the Plate</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="CHF 33, un repas livré à quelqu’un qui en a besoin.">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/style.css">
+<meta property="og:title" content="Faire un don | Pass the Plate"><meta property="og:description" content="CHF 33, un repas livré à quelqu’un qui en a besoin.">
+<meta property="og:image" content="/partage.png"><meta name="twitter:card" content="summary_large_image">
+</head><body>
+<header class="sub pe"><nav><a href="/">Pass the Plate</a><a href="/uber">Uber</a><a href="/caritas">Caritas</a><a href="/pilote">Le pilote</a><a href="/dons" aria-current=page class=don>Dons</a><a href="/en/donate" lang="en" hreflang="en">EN</a></nav></header>
+<section class="band do"><div class="tk"><form id="don" novalidate>
+<h1 class="h">Offrez un repas. Un vrai.</h1>
+<p>CHF 33 paient le plat, la livraison et le service. Vous choisissez le montant, l’association choisit la personne.</p>
+<p id="etat" class="note" role="status">Vérification du paiement…</p>
+<fieldset><legend>Fréquence</legend><div class="r2"><label><input type="radio" name="freq" value="once" id="freq-once" checked><span><b>Une fois</b></span></label><label><input type="radio" name="freq" value="month" id="freq-month" ><span><b>Chaque mois</b></span></label></div></fieldset>
+<fieldset><legend>Montant</legend><div class="r2"><label><input type="radio" name="amt" value="33" id="amt-33" checked><span><b>CHF 33</b>1 repas</span></label><label><input type="radio" name="amt" value="66" id="amt-66" ><span><b>CHF 66</b>2 repas</span></label><label><input type="radio" name="amt" value="165" id="amt-165" ><span><b>CHF 165</b>5 repas</span></label><label><input type="radio" name="amt" value="other" id="amt-other" ><span><b>Autre</b>montant libre</span></label></div>
+<label class="oth" id="oth" hidden>Votre montant en CHF (de 5 à 5’000)<input id="custom" type="number" inputmode="decimal" min="5" max="5000" step="1"></label></fieldset>
+<label class="oth" for="mot">Un mot pour la personne (facultatif)</label><textarea id="mot" maxlength="140" rows="2" placeholder="Bonne soirée à vous."></textarea><p class="src" style="margin-top:4px">N’indiquez ni nom ni coordonnées.</p>
+<label class="chk"><input type="checkbox" id="frais"><span>J’ajoute environ <b id="fee">CHF 1.30</b> pour couvrir les frais de paiement.</span></label>
+<button class="btn" id="go" disabled>Donner CHF 33</button><p id="err" role="alert"></p>
+</form><div><div class="rc"><h3 style="margin-bottom:12px">Le ticket, sans rien cacher</h3><div><span>Un repas au choix</span><b>CHF 25</b></div><div><span>Livraison et service</span><b>CHF 8</b></div><div><span>Un mot gentil</span><b>offert</b></div><div class="t"><span>Total</span><span>CHF 33</span></div><p style="font-size:14px">Montants moyens estimés, à confirmer avec Uber.</p></div><div class="fine"><p>Le paiement se fait sur la page sécurisée de Stripe. Nous recevons votre e-mail, le montant et votre mot, jamais votre numéro de carte.</p><p>Pour arrêter un don mensuel : contact@geniuslab.ch.</p></div></div></div></section>
+<footer class="band"><h2>Il reste des fenêtres à allumer</h2><p style="margin-top:14px;font-size:19px">Uber, Caritas : il suffit de deux « oui ».</p>
+<div class="b"><a class="btn lite" href="/dons">Offrir un repas</a><a class="btn lite" href="mailto:contact@geniuslab.ch?subject=Pass%20the%20Plate">Écrire à Noura</a></div>
+<p style="font-weight:800">Noura Schärer, contact@geniuslab.ch</p>
+<p class="src">Proposition indépendante. Ni Uber ni Caritas ne l’ont approuvée à ce jour. Les marques appartiennent à leurs propriétaires.</p></footer>
+<script src="/dons.js"></script></body></html>
