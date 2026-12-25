@@ -28,7 +28,7 @@ Site statique bilingue, sans dépendance ni étape de build.
 
 ## Calendrier visé
 
-Lausanne le 4 janvier 2027, puis Fribourg, Genève, Neuchâtel, Sion et Delémont, une ville par mois. Ces dates dépendent de l'accord de chaque Caritas et de la couverture d'Uber Eats.
+Lancement de la campagne le 4 janvier 2027. Ouvertures : Lausanne le 4 février, Fribourg le 4 mars, Genève le 4 avril, Neuchâtel le 4 mai, Sion le 4 juin, Delémont le 4 juillet. Chaque ville a un mois de préparation. Ces dates dépendent de l'accord de chaque Caritas et de la couverture d'Uber Eats.
 
 ## À savoir
 
